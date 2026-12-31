@@ -129,6 +129,10 @@ inkstock-inventory-agent/
 
 ## 👤 Autor
 
-**María Belén Levis** — [GitHub](https://github.com/mbelenlevis-94)
+**María Belén Levis** 
 
-Parte de una serie de proyectos de portfolio en desarrollo de agentes de IA aplicados a e-commerce y gestión de inventario.
+
+Desarrollado de forma autodidacta, con asistencia de Claude (Anthropic) para la
+implementación.
+
+Parte de mi portfolio de agentes de IA — ver el conjunto completo en mi perfil de GitHub.
