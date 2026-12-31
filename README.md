@@ -127,14 +127,6 @@ inkstock-inventory-agent/
 
 ---
 
-## 🔭 Próximos pasos
-
-- [ ] Redacción de resumen con Claude API en producción (endpoint activo)
-- [ ] Dashboard simple para visualizar el histórico de `inventario_logs`
-- [ ] Agente #3 de la serie: arquitectura con configuración por usuario final
-
----
-
 ## 👤 Autor
 
 **María Belén Levis** — [GitHub](https://github.com/mbelenlevis-94)
