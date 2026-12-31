@@ -47,7 +47,7 @@ Windows Task Scheduler ejecuta el análisis automáticamente cada día
 
 ### Decisión de diseño: ¿por qué Python decide y Claude solo redacta?
 
-Este proyecto es el segundo de una serie de dos agentes con arquitecturas deliberadamente distintas:
+Este proyecto es el segundo de una serie de agentes con arquitecturas deliberadamente distintas:
 
 - **[Proyecto 1 — Agente de Atención al Cliente](https://github.com/mbelenlevis-94/mercadolibre-ai-agent):** agente **conversacional**, responde una pregunta puntual, Claude decide qué Tool llamar según el contexto de la consulta.
 - **Este proyecto:** agente de **monitoreo proactivo**, no hay una pregunta — hay que evaluar 28 productos contra reglas numéricas fijas. Delegarle esa decisión a Claude vía Tools implicaría o bien 28 llamadas a la API por corrida (lento, costoso, y reimplementando en lenguaje natural una lógica que ya es determinística), o una sola llamada masiva donde Claude "adivina" umbrales que en realidad son matemática simple.
@@ -127,12 +127,11 @@ inkstock-inventory-agent/
 
 ---
 
-## 👤 Autor
+## 👤 Autora
 
-**María Belén Levis** 
-
+**María Belén Levis** — Profesional en gestión operativa, CX y e-commerce (Mercado Libre, Tienda Nube), en transición hacia roles de Gestión en el ecosistema tecnológico.
 
 Desarrollado de forma autodidacta, con asistencia de Claude (Anthropic) para la
 implementación.
 
-Parte de mi portfolio de agentes de IA — ver el conjunto completo en mi perfil de GitHub.
+📧 m.belenlevis@gmail.com
