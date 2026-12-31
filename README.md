@@ -133,5 +133,3 @@ inkstock-inventory-agent/
 
 Desarrollado de forma autodidacta, con asistencia de Claude (Anthropic) para la
 implementación.
-
-📧 m.belenlevis@gmail.com
